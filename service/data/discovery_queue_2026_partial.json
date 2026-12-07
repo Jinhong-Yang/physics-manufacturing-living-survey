@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "run_id": "discovery_queue_2026_20261130T142750Z",
-  "generated_at": "2026-11-30T14:27:50.876543+00:00",
+  "run_id": "discovery_queue_2026_20261207T141409Z",
+  "generated_at": "2026-12-07T14:14:09.729853+00:00",
   "classification": "partial-year official-conference title discovery queue; sensitivity and triage only; separate from completed 2020-2025 review and denominators",
-  "source_cutoff_date": "2026-11-30",
-  "source_catalog_run_id": "catalog_2026_partial_20261130T142749Z",
+  "source_cutoff_date": "2026-12-07",
+  "source_catalog_run_id": "catalog_2026_partial_20261207T141408Z",
   "monitored_year": 2026,
   "latest_source_check_status": [
     {
@@ -15,7 +15,7 @@
       "records_path": "runs/wp1/search/partial_2026_catalogs/cvpr_2026/records.json",
       "url": "https://openaccess.thecvf.com/CVPR2026?day=all",
       "record_count": 4042,
-      "capture_time": "2026-11-30T14:27:17.057106+00:00",
+      "capture_time": "2026-12-07T14:13:38.651099+00:00",
       "sha256": "8af49e25ae802a5150596890723adbca037730365503682aa4cb1b3735ab6c74"
     },
     {
@@ -26,8 +26,8 @@
       "records_path": "runs/wp1/search/partial_2026_catalogs/iclr_2026/records.json",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026",
       "record_count": 5351,
-      "capture_time": "2026-11-30T14:27:20.969223+00:00",
-      "sha256": "59af9bf3be85dbda39497770b5d0aaf1f9d7fa6ee1caf9386f59d94a7674ab88"
+      "capture_time": "2026-12-07T14:13:42.761409+00:00",
+      "sha256": "25fdce5fa1f917b44a7d564110695674e7c1702701b5dd78875dd83754a54bb7"
     },
     {
       "source_id": "ijcai_2026",
@@ -61,8 +61,8 @@
       "records_path": "runs/wp1/search/partial_2026_catalogs/icml_2026/records.json",
       "url": "https://proceedings.mlr.press/v306/",
       "record_count": 6552,
-      "capture_time": "2026-11-30T14:27:22.422846+00:00",
-      "sha256": "b6bb3f3207225197ffe44514c58959f1a103a36d6c2e19e42d96d6e649f45a2e"
+      "capture_time": "2026-12-07T14:13:43.978916+00:00",
+      "sha256": "bffda588fb76b5a9b46f41fbe78d028d0621cd00785b99242e2302a1d2b805f3"
     },
     {
       "source_id": "eccv_2026",
@@ -85,7 +85,7 @@
       "returncode": 0,
       "prior_capture_retained": false,
       "records_path": "runs/wp1/search/aaai_ojs_catalog/aaai_2026/records.json",
-      "log_sha256": "6eb265eb17e3a35974963c180b6de24452a8c977da2d8f272c58053aa9cf53d2"
+      "log_sha256": "a66428ec39db1bbb8665c373845017bf65e5cf2d740ee23bdf6243bb2b3e979d"
     },
     {
       "source_id": "iccv_2026",
@@ -94,7 +94,7 @@
       "status": "biennial_off_year"
     }
   ],
-  "source_catalog_summary": "runs/wp1/search/partial_2026_catalogs/catalog_2026_partial_20261130T142749Z_summary.json",
+  "source_catalog_summary": "runs/wp1/search/partial_2026_catalogs/catalog_2026_partial_20261207T141408Z_summary.json",
   "source_frame": [
     {
       "venue": "AAAI",
@@ -103,11 +103,11 @@
       "track_scope": "official_OJS_issues_archived_under_AAAI_journal",
       "source_url": null,
       "retrieved_at": null,
-      "capture_run_id": "aaai_ojs_20261130T142724Z",
+      "capture_run_id": "aaai_ojs_20261207T141346Z",
       "latest_check_status": "index_fetched_and_parsed",
       "prior_capture_retained_after_failed_check": false,
       "catalog_file": "runs/wp1/search/aaai_ojs_catalog/aaai_2026/records.json",
-      "catalog_file_sha256": "6f741e8915455570302ca6bf40d5ded40dd7a70d24728ec0108aa6bd5d46bae5",
+      "catalog_file_sha256": "d9a4426c0bdeac5ac77b81ee7d077c44df7268a6b7f7f382eb804254de7ce1cc",
       "raw_response_sha256": null
     },
     {
@@ -116,12 +116,12 @@
       "record_count": 4042,
       "track_scope": "official_index; individual track eligibility pending",
       "source_url": "https://openaccess.thecvf.com/CVPR2026?day=all",
-      "retrieved_at": "2026-11-30T14:27:17.027794+00:00",
+      "retrieved_at": "2026-12-07T14:13:38.625567+00:00",
       "capture_run_id": null,
       "latest_check_status": "index_fetched_and_parsed",
       "prior_capture_retained_after_failed_check": false,
       "catalog_file": "runs/wp1/search/partial_2026_catalogs/cvpr_2026/records.json",
-      "catalog_file_sha256": "0a9dad9b046f9ea7ba910217957365a50b56837fde8f04eb86091ba1cac5c861",
+      "catalog_file_sha256": "81587be024e0a5b7e1860d6c0552d2302d2293cbb579bd0635b47f9bf782415c",
       "raw_response_sha256": "8af49e25ae802a5150596890723adbca037730365503682aa4cb1b3735ab6c74"
     },
     {
@@ -130,13 +130,13 @@
       "record_count": 5351,
       "track_scope": "official_index; individual track eligibility pending",
       "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026",
-      "retrieved_at": "2026-11-30T14:27:20.930454+00:00",
+      "retrieved_at": "2026-12-07T14:13:42.730071+00:00",
       "capture_run_id": null,
       "latest_check_status": "index_fetched_and_parsed",
       "prior_capture_retained_after_failed_check": false,
       "catalog_file": "runs/wp1/search/partial_2026_catalogs/iclr_2026/records.json",
-      "catalog_file_sha256": "04c1e321902c65ec4708f50f2107de97391a68bfa88ac8f2cdac1e3ea7286f01",
-      "raw_response_sha256": "59af9bf3be85dbda39497770b5d0aaf1f9d7fa6ee1caf9386f59d94a7674ab88"
+      "catalog_file_sha256": "cc1432516ac2120c80c84a667c07b9183e368a54ec57b581d1c70d6888813ee1",
+      "raw_response_sha256": "25fdce5fa1f917b44a7d564110695674e7c1702701b5dd78875dd83754a54bb7"
     },
     {
       "venue": "ICML",
@@ -144,13 +144,13 @@
       "record_count": 6552,
       "track_scope": "official_index; individual track eligibility pending",
       "source_url": "https://proceedings.mlr.press/v306/",
-      "retrieved_at": "2026-11-30T14:27:22.385366+00:00",
+      "retrieved_at": "2026-12-07T14:13:43.943360+00:00",
       "capture_run_id": null,
       "latest_check_status": "index_fetched_and_parsed",
       "prior_capture_retained_after_failed_check": false,
       "catalog_file": "runs/wp1/search/partial_2026_catalogs/icml_2026/records.json",
-      "catalog_file_sha256": "898022495939c204fc3252ddffae3b7eb493002ba25a83405c3017bce120f349",
-      "raw_response_sha256": "b6bb3f3207225197ffe44514c58959f1a103a36d6c2e19e42d96d6e649f45a2e"
+      "catalog_file_sha256": "119d2bce6fccac5e942c05ddf2041dfacb2045b68671de589b829483cbbbf9a7",
+      "raw_response_sha256": "bffda588fb76b5a9b46f41fbe78d028d0621cd00785b99242e2302a1d2b805f3"
     },
     {
       "venue": "IJCAI",
@@ -78349,7 +78349,7 @@
       "records_path": "runs/wp1/search/partial_2026_catalogs/cvpr_2026/records.json",
       "url": "https://openaccess.thecvf.com/CVPR2026?day=all",
       "record_count": 4042,
-      "capture_time": "2026-11-30T14:27:17.057106+00:00",
+      "capture_time": "2026-12-07T14:13:38.651099+00:00",
       "sha256": "8af49e25ae802a5150596890723adbca037730365503682aa4cb1b3735ab6c74"
     },
     {
@@ -78360,8 +78360,8 @@
       "records_path": "runs/wp1/search/partial_2026_catalogs/iclr_2026/records.json",
       "url": "https://proceedings.iclr.cc/paper_files/paper/2026",
       "record_count": 5351,
-      "capture_time": "2026-11-30T14:27:20.969223+00:00",
-      "sha256": "59af9bf3be85dbda39497770b5d0aaf1f9d7fa6ee1caf9386f59d94a7674ab88"
+      "capture_time": "2026-12-07T14:13:42.761409+00:00",
+      "sha256": "25fdce5fa1f917b44a7d564110695674e7c1702701b5dd78875dd83754a54bb7"
     },
     {
       "source_id": "ijcai_2026",
@@ -78395,8 +78395,8 @@
       "records_path": "runs/wp1/search/partial_2026_catalogs/icml_2026/records.json",
       "url": "https://proceedings.mlr.press/v306/",
       "record_count": 6552,
-      "capture_time": "2026-11-30T14:27:22.422846+00:00",
-      "sha256": "b6bb3f3207225197ffe44514c58959f1a103a36d6c2e19e42d96d6e649f45a2e"
+      "capture_time": "2026-12-07T14:13:43.978916+00:00",
+      "sha256": "bffda588fb76b5a9b46f41fbe78d028d0621cd00785b99242e2302a1d2b805f3"
     },
     {
       "source_id": "eccv_2026",
@@ -78419,7 +78419,7 @@
       "returncode": 0,
       "prior_capture_retained": false,
       "records_path": "runs/wp1/search/aaai_ojs_catalog/aaai_2026/records.json",
-      "log_sha256": "6eb265eb17e3a35974963c180b6de24452a8c977da2d8f272c58053aa9cf53d2"
+      "log_sha256": "a66428ec39db1bbb8665c373845017bf65e5cf2d740ee23bdf6243bb2b3e979d"
     },
     {
       "source_id": "iccv_2026",

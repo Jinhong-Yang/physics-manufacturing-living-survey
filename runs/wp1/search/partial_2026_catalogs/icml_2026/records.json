@@ -5,9 +5,9 @@
   "year": 2026,
   "source_url": "https://proceedings.mlr.press/v306/",
   "final_url": "https://proceedings.mlr.press/v306/",
-  "retrieved_at": "2026-11-30T14:27:22.385366+00:00",
+  "retrieved_at": "2026-12-07T14:13:43.943360+00:00",
   "http_status": 200,
-  "raw_response_sha256": "b6bb3f3207225197ffe44514c58959f1a103a36d6c2e19e42d96d6e649f45a2e",
+  "raw_response_sha256": "bffda588fb76b5a9b46f41fbe78d028d0621cd00785b99242e2302a1d2b805f3",
   "record_count": 6552,
   "records": [
     {
@@ -55209,7 +55209,7 @@
     },
     {
       "title": "SubspacePath Pruner: Inference-time Pruning via Probe-based Representation–Parameter Coupling",
-      "authors": "Gong Zhiren, Yikun Hou, Fan Wu, Che Wang, Fuyao Zhang, Tiantong Wu, Yurong Hao, Jiaming Zhang, Yiyang Duan, Tiantong Wang, Fei Huang, Chau Yuen, Wei Yang Bryan Lim",
+      "authors": "Zhiren Gong, Yikun Hou, Fan Wu, Che Wang, Fuyao Zhang, Tiantong Wu, Yurong Hao, Jiaming Zhang, Yiyang Duan, Tiantong Wang, Fei Huang, Chau Yuen, Wei Yang Bryan Lim",
       "track": "icml_proceedings_volume",
       "proceedings_url": "https://proceedings.mlr.press/v306/zhiren26a.html",
       "abstract_url": "https://proceedings.mlr.press/v306/zhiren26a.html",
@@ -55218,7 +55218,7 @@
     },
     {
       "title": "XDomainBench: Diagnosing Reasoning Collapse in High-Dimensional Scientific Knowledge Composition",
-      "authors": "Gong Zhiren, Tiantong Wu, Jiaming Zhang, Fuyao Zhang, Che Wang, Yurong Hao, Yikun Hou, Foo Ping, Yilei Zhao, Fei Huang, Chau Yuen, Wei Yang Bryan Lim",
+      "authors": "Zhiren Gong, Tiantong Wu, Jiaming Zhang, Fuyao Zhang, Che Wang, Yurong Hao, Yikun Hou, Foo Ping, Yilei Zhao, Fei Huang, Chau Yuen, Wei Yang Bryan Lim",
       "track": "icml_proceedings_volume",
       "proceedings_url": "https://proceedings.mlr.press/v306/zhiren26b.html",
       "abstract_url": "https://proceedings.mlr.press/v306/zhiren26b.html",
